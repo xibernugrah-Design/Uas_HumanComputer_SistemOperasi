@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arsitektur dan Komponen | Leap 15.0 untuk Pemula</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="os">
+<a class="lompat" href="#isi">Lewati ke konten</a>
+<header id="navbar"></header>
+<main class="wrap" id="isi">
+<div class="judul-artikel"><h1>Informasi &amp; Arsitektur Sistem Operasi</h1><p class="meta">Oleh: Admin | 25 Nov 2026</p></div>
+<div class="tiga">
+<div><h2>Pengantar</h2>
+<p>Sistem operasi menjadi perantara antara perangkat keras dan program. Pada openSUSE Leap 15.0, perantara itu tersusun berlapis: kernel Linux di dasar, layanan sistem di atasnya, lalu desktop dan aplikasi.</p>
+<p>Klik salah satu kotak pada grid untuk melihat perannya.</p></div>
+<div><h2>Arsitektur Grid 4x4</h2>
+<div class="kisi" id="kisi"></div>
+<div class="detail" id="detail" aria-live="polite">Pilih sebuah kotak untuk melihat penjelasannya.</div></div>
+<div><h2>Komponen Sistem</h2>
+<ul><li><b>Kernel</b>: mengatur CPU, memori, dan perangkat.</li><li><b>systemd</b>: menjalankan dan mengawasi layanan.</li><li><b>YaST dan zypper</b>: pengaturan sistem dan manajemen paket.</li><li><b>Btrfs</b>: sistem berkas root dengan snapshot.</li></ul></div>
+</div>
+<div class="bawah">
+<div><h2>Analisis &amp; Detail Sistem Operasi</h2>
+<p>Pemisahan lapisan membuat sistem mudah dirawat: aplikasi tidak menyentuh perangkat keras langsung, melainkan lewat pustaka dan kernel. Snapshot Btrfs memungkinkan sistem dikembalikan ke kondisi sebelum pembaruan bermasalah.</p></div>
+<div><h2>Urutan Booting</h2>
+<ol><li>Firmware menjalankan GRUB2.</li><li>GRUB2 memuat kernel Linux.</li><li>Kernel memulai systemd.</li><li>systemd menyalakan layanan dan desktop.</li></ol>
+<a class="tombol" href="tutorial.html">Buka Tutorial</a></div>
+</div>
+</main>
+<footer id="footer"></footer>
+<script src="script.js" defer></script>
+</body></html>
