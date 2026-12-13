@@ -61,10 +61,20 @@ if (halaman === "os") {
 }
 
 
-/* ===== 5. Instalasi: langkah dengan slot tangkapan layar ===== */
+/* ===== 5. Instalasi: 30 gambar dari demo kelompok (assets/instal-01.png dst.) ===== */
 if (halaman === "instalasi") {
-  const langkah = ["Unduh ISO dan siapkan media (flashdisk atau mesin virtual)","Boot dari media, pilih Installation","Pilih bahasa dan keyboard, setujui lisensi","Atur jaringan dan repositori online","Pilih System Role: Desktop with GNOME","Atur partisi (usulan Btrfs untuk root)","Pilih zona waktu","Buat pengguna dan kata sandi","Periksa ringkasan lalu mulai instal","Reboot dan masuk ke desktop GNOME"];
-  $("langkah").innerHTML = langkah.map((j, i) => { const n = String(i + 1).padStart(2, "0"); return `<figure><h3>${i+1}. ${j}</h3><div class="ph">[ Tangkapan layar assets/instal-${n}.png ]</div><img src="assets/instal-${n}.png" alt="Tangkapan layar langkah ${i+1}: ${j}" onload="this.previousElementSibling.hidden=true" onerror="this.hidden=true"><figcaption>Tulis apa yang kamu pilih dan alasannya.</figcaption></figure>`; }).join("");
+  // Judul singkat tiap gambar; urutannya = nomor file. Tambahkan keterangan sendiri bila perlu.
+  const tahap = [
+    ["Tahap 1: Mengunduh ISO", ["Mencari installer di Google","Halaman unduhan openSUSE","Memilih ISO DVD x86_64","ISO mulai diunduh"]],
+    ["Tahap 2: Membuat mesin virtual", ["Membuka VirtualBox","Nama mesin dan file ISO","Memori, CPU, dan disk","Ringkasan konfigurasi","Mesin virtual terbuat","Memeriksa media ISO di Storage"]],
+    ["Tahap 3: Booting dan instalasi", ["Menjalankan mesin virtual","Menu boot openSUSE","Peringatan kunci repositori","Inisialisasi jaringan","Bahasa, keyboard, dan lisensi","Memilih System Role GNOME","Usulan partisi","Zona waktu sebelum diubah","Zona waktu Asia/Jakarta","Membuat pengguna lokal","Konfirmasi instalasi","Ringkasan pengaturan","Instalasi berjalan","Instalasi selesai dan reboot"]],
+    ["Tahap 4: Tahap akhir", ["Mematikan mesin virtual","Pengaturan display","Melepas ISO dari drive","Boot dari hard disk","Logo Leap saat booting","Desktop GNOME tampil"]]
+  ];
+  let n = 0;
+  $("langkah").innerHTML = tahap.map(([h, daftar]) => `<h2>${h}</h2><div class="galeri">` + daftar.map(j => {
+    n++; const f = String(n).padStart(2, "0");
+    return `<figure><h3>${n}. ${j}</h3><div class="ph">[ assets/instal-${f}.png ]</div><img loading="lazy" src="assets/instal-${f}.png" alt="Tangkapan layar: ${j}" onload="this.previousElementSibling.hidden=true" onerror="this.hidden=true"></figure>`;
+  }).join("") + `</div>`).join("");
 }
 
 /* ===== 6. Tutorial ===== */

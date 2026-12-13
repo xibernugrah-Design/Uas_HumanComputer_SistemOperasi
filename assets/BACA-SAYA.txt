@@ -1,1 +1,2 @@
-Taruh tangkapan layar asli di sini. Nama: instal-01.png ... instal-10.png, paket-01.png ... (lihat README).
+instal-01 sampai instal-30.png: dari demo kelompok (peta nama di PETA-GAMBAR.txt).
+Masih perlu diambil: paket-01, paket-02, pengguna-01, sudo-01, proses-01, proses-02 (.png).

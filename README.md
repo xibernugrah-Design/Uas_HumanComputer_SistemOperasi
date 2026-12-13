@@ -13,7 +13,7 @@
 Beranda=index, Profil=profil, Arsitektur=sistem-operasi, Instalasi=instalasi, Paket+Pengguna+Perintah=tutorial (6 materi), Kelebihan/Kekurangan=rekomendasi. Tentang wajib untuk keterangan bantuan AI dan kredit gambar.
 
 ## Yang harus kamu isi
-1. Tangkapan layar ke assets/ dengan nama: instal-01.png sampai instal-10.png, paket-01/02, pengguna-01, sudo-01, proses-01/02 (.png). Slot kosong tampil sebagai kotak putus-putus.
+1. Gambar instalasi (instal-01 sampai instal-30.png) sudah terisi dari demo kelompok, lihat assets/PETA-GAMBAR.txt. Yang masih perlu kamu ambil: paket-01, paket-02, pengguna-01, sudo-01, proses-01, proses-02 (.png). Slot kosong tampil sebagai kotak putus-putus.
 2. Teks bertanda "Draf" (Profil, Rekomendasi, Tentang, spek minimum): tulis ulang dengan bahasamu.
 3. Kolom "Jelaskan output milikmu" di script.js (array materi): ganti dengan output asli dari mesinmu.
 4. Perbarui daftar bantuan AI di tentang.html sesuai kenyataan.
